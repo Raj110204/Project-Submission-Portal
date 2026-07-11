@@ -1,0 +1,2 @@
+
+--- Capture Session Started at 2026-07-11 12:16:47 on interface 192.168.100.1 - Ethernet adapter Ethernet 2 ---
